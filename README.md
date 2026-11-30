@@ -46,10 +46,11 @@ Changes apply to reports archived after the change. To rebuild older reports, in
 
 ### Requirements
 
-- Matomo 5, with Ecommerce enabled for the website.
+- Matomo 6, with Ecommerce enabled for the website. Plugin versions 6.x are for Matomo 6; for Matomo 5 install a 5.x
+  version (the Marketplace picks the right one for your Matomo).
 - Ecommerce orders tracked with their items (`addEcommerceItem` and `trackEcommerceOrder`). Product views are shown if
   the shop tracks them with `setEcommerceView`.
-- PHP 7.4 or later.
+- PHP 8.1 or later (the Matomo 6 minimum).
 
 ### Privacy
 
@@ -101,11 +102,14 @@ Tests:
 # unit tests, without Matomo
 phpunit -c phpunit.xml.dist
 
-# unit and integration tests, inside a Matomo 5 development checkout (git clone, not the release zip)
+# unit and integration tests, inside a Matomo 6 development checkout (git clone, not the release zip)
 ./console tests:run FirearmsEcommerce
 ```
 
 The product type, brand and caliber rules are in `Classifier/`, which has no Matomo dependencies.
+
+Branches: `6.x` holds the plugin versions for Matomo 6 (PHP 8.1+), `main` the 5.x versions for Matomo 5 (PHP 7.4+).
+A plugin version cannot declare support for two Matomo majors, so fixes are applied to both branches.
 
 ## License
 

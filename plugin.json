@@ -1,11 +1,11 @@
 {
     "name": "FirearmsEcommerce",
     "description": "Ecommerce reports for gun and ammo shops: sales by caliber, brand and product type, and the cost per round of ammunition.",
-    "version": "5.0.0",
+    "version": "6.0.0",
     "theme": false,
     "require": {
-        "matomo": ">=5.0.0,<6.0.0-b1",
-        "php": ">=7.4.0"
+        "matomo": ">=6.0.0-b1,<7.0.0-b1",
+        "php": ">=8.1.0"
     },
     "authors": [
         {
